@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+
+# written when the code runs on invented data
+synthetic_data/
+outputs/
+executed/
